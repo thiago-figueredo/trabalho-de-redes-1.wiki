@@ -22,5 +22,3 @@
 # Sobre o Projeto
 
 Este repositório contém um projeto prático desenvolvido para simulação e configuração de redes de computadores utilizando o Cisco Packet Tracer. O objetivo deste projeto é oferecer uma experiência prática e didática no campo das redes, aplicando conceitos teóricos em um ambiente de simulação realista. O projeto foi desenvolvido como parte do curso de Redes de Computadores, visando proporcionar uma compreensão aprofundada dos fundamentos de redes, protocolos, topologias e práticas de configuração. Utilizando o Packet Tracer, exploramos cenários de redes com diferentes dispositivos, topologias de conexão, configurações de roteadores, switches, endereçamento IP, Wifi, entre outros conceitos essenciais.
-
-[Wiki](https://github.com/adrianmouzinho/cisco-packet-tracer/wiki/Simula%C3%A7%C3%A3o-de-Rede-com-Cisco-Packet-Tracer)
