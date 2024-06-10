@@ -19,6 +19,6 @@
 </div>
 </div>
 
-# Sobre o Projeto
+# Tutorial de como implementar um servidor com Windows Server 2019
 
-Este repositório contém um projeto prático desenvolvido para simulação e configuração de redes de computadores utilizando o Cisco Packet Tracer. O objetivo deste projeto é oferecer uma experiência prática e didática no campo das redes, aplicando conceitos teóricos em um ambiente de simulação realista. O projeto foi desenvolvido como parte do curso de Redes de Computadores, visando proporcionar uma compreensão aprofundada dos fundamentos de redes, protocolos, topologias e práticas de configuração. Utilizando o Packet Tracer, exploramos cenários de redes com diferentes dispositivos, topologias de conexão, configurações de roteadores, switches, endereçamento IP, Wifi, entre outros conceitos essenciais.
+Bem-vindo ao guia de implementação de servidor com o Windows Server 2019! Este projeto tem como propósito fornecer um passo a passo para configurar um servidor funcional, capaz de hospedar serviços como FTP, web, compartilhamento de arquivos e outros, usando o sistema operacional Windows Server. Neste tutorial, você encontrará instruções detalhadas desde a preparação do ambiente, incluindo o download e a instalação do Windows Server 2019, até a configuração de serviços como FTP, servidor web e servidor de arquivos. Cada seção foi cuidadosamente desenvolvida para proporcionar uma compreensão clara e abrangente do processo de implementação do servidor. Lembre-se de que este tutorial serve como uma introdução básica à configuração de servidores, e que há muitos aspectos mais avançados a serem explorados. Sinta-se à vontade para experimentar e expandir as configurações conforme sua necessidade e interesse.
